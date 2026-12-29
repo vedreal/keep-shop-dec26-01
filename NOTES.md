@@ -83,3 +83,9 @@ each day, length 1–1000, no link, no boasting words, deterministic output.
 Winner shipped in main.py (revised once after first run: "the bench by
 the stove" echoes her exact ask). 843 chars. Tests: gate, stamp chain,
 structure/no-filler, end-to-end write — all pass. No external call made.
+
+## Revision 2026-12-29 (reviser)
+Added test_exact_phrases_verbatim: all nine spoken/thought lines must
+appear exactly once, in day order, with kept-word invariants (two coins
+x2, till six x4, no "till seven"). This guards the exact-answer and
+keeps-its-word criteria against paraphrase drift; entry text unchanged.
